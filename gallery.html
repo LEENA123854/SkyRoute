@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore beautiful travel moments with SkyRoute.">
+    <title>Gallery | SkyRoute</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">
+            <i class="ri-flight-takeoff-line"></i> SkyRoute<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="booking.html" class="header-book-btn">Book Now <i class="ri-arrow-right-line"></i></a>
+        <i class="ri-menu-line" id="menu-bar"></i>
+    </header>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-content">
+            <span class="gallery-label">
+                <i class="ri-camera-lens-line"></i> OUR TRAVEL STORIES
+            </span>
+
+            <h1>Moments That <span>Stay Forever.</span></h1>
+
+            <p>
+                Every destination has a story. Explore beautiful places,
+                unforgettable experiences and memories from around the world.
+            </p>
+
+            <a href="#gallery" class="gallery-explore-btn">
+                Explore Gallery <i class="ri-arrow-down-line"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="gallery-heading">
+            <span>TRAVEL INSPIRATION</span>
+            <h2>Explore Our <span>Gallery</span></h2>
+            <p>A collection of beautiful destinations and unforgettable journeys.</p>
+        </div>
+
+        <div class="gallery-filters">
+            <button class="gallery-filter active" data-filter="all">All Photos</button>
+            <button class="gallery-filter" data-filter="nature">Nature</button>
+            <button class="gallery-filter" data-filter="beach">Beaches</button>
+            <button class="gallery-filter" data-filter="city">Cities</button>
+            <button class="gallery-filter" data-filter="adventure">Adventure</button>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="img1.jpg" alt="Beautiful nature destination">
+                <div class="gallery-overlay">
+                    <span>Nature Escape</span>
+                    <h3>Into The Wild</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="beach">
+                <img src="img2.jpg" alt="Beautiful beach">
+                <div class="gallery-overlay">
+                    <span>Beach Paradise</span>
+                    <h3>Ocean Dreams</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="img3.jpg" alt="Beautiful city">
+                <div class="gallery-overlay">
+                    <span>City Life</span>
+                    <h3>Urban Wonders</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="adventure">
+                <img src="img4.jpg" alt="Adventure destination">
+                <div class="gallery-overlay">
+                    <span>Adventure</span>
+                    <h3>Beyond Limits</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="img5.jpg" alt="Mountain landscape">
+                <div class="gallery-overlay">
+                    <span>Nature Escape</span>
+                    <h3>Mountain Magic</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="beach">
+                <img src="img6.jpg" alt="Tropical beach">
+                <div class="gallery-overlay">
+                    <span>Beach Paradise</span>
+                    <h3>Golden Shores</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="img7.jpg" alt="European city">
+                <div class="gallery-overlay">
+                    <span>City Life</span>
+                    <h3>City Lights</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="adventure">
+                <img src="img8.jpg" alt="Travel adventure">
+                <div class="gallery-overlay">
+                    <span>Adventure</span>
+                    <h3>Chase The Horizon</h3>
+                    <button class="gallery-view"><i class="ri-zoom-in-line"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery Lightbox -->
+    <div class="gallery-lightbox" id="gallery-lightbox">
+        <button class="gallery-close" id="gallery-close">
+            <i class="ri-close-line"></i>
+        </button>
+        <button class="gallery-prev" id="gallery-prev">
+            <i class="ri-arrow-left-line"></i>
+        </button>
+        <img src="" alt="Gallery preview" id="gallery-preview">
+        <button class="gallery-next" id="gallery-next">
+            <i class="ri-arrow-right-line"></i>
+        </button>
+    </div>
+
+    <!-- CTA -->
+    <section class="gallery-cta">
+        <div>
+            <span>YOUR NEXT STORY STARTS HERE</span>
+            <h2>Ready To Explore The World?</h2>
+            <p>Let's turn your travel dreams into beautiful memories.</p>
+            <a href="booking.html">Plan Your Journey <i class="ri-arrow-right-line"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="box-container">
+
+            <div class="box">
+                <h3>SkyRoute</h3>
+                <p>Your journey, our way. Discover the world with unforgettable travel experiences.</p>
+            </div>
+
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="services.html">Services</a>
+            </div>
+
+            <div class="box">
+                <h3>Explore</h3>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html">Booking</a>
+            </div>
+
+            <div class="box">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="ri-facebook-fill"></i> Facebook</a>
+                <a href="#"><i class="ri-instagram-line"></i> Instagram</a>
+                <a href="#"><i class="ri-twitter-x-line"></i> Twitter</a>
+            </div>
+
+        </div>
+
+        <div class="credit">
+            Created with <span>♥</span> by SkyRoute | All Rights Reserved
+        </div>
+    </footer>
+
+    <script src="Main.js"></script>
+
+    <script>
+        // Gallery filters
+        const filterButtons = document.querySelectorAll(".gallery-filter");
+        const galleryItems = document.querySelectorAll(".gallery-item");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+                button.classList.add("active");
+
+                const filter = button.dataset.filter;
+
+                galleryItems.forEach(item => {
+                    item.style.display =
+                        filter === "all" || item.dataset.category === filter
+                            ? "block" : "none";
+                });
+            });
+        });
+
+        // Gallery lightbox
+        const lightbox = document.getElementById("gallery-lightbox");
+        const preview = document.getElementById("gallery-preview");
+        const closeBtn = document.getElementById("gallery-close");
+        const nextBtn = document.getElementById("gallery-next");
+        const prevBtn = document.getElementById("gallery-prev");
+
+        let currentIndex = 0;
+
+        function getVisibleImages() {
+            return [...galleryItems]
+                .filter(item => item.style.display !== "none")
+                .map(item => item.querySelector("img"));
+        }
+
+        function showImage(index) {
+            const images = getVisibleImages();
+            if (!images.length) return;
+
+            currentIndex = (index + images.length) % images.length;
+            preview.src = images[currentIndex].src;
+            lightbox.classList.add("active");
+        }
+
+        document.querySelectorAll(".gallery-view").forEach(button => {
+            button.addEventListener("click", () => {
+                const images = getVisibleImages();
+                const image = button.closest(".gallery-item").querySelector("img");
+                showImage(images.indexOf(image));
+            });
+        });
+
+        closeBtn.addEventListener("click", () => {
+            lightbox.classList.remove("active");
+        });
+
+        nextBtn.addEventListener("click", () => showImage(currentIndex + 1));
+        prevBtn.addEventListener("click", () => showImage(currentIndex - 1));
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) {
+                lightbox.classList.remove("active");
+            }
+        });
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") lightbox.classList.remove("active");
+            if (event.key === "ArrowRight") showImage(currentIndex + 1);
+            if (event.key === "ArrowLeft") showImage(currentIndex - 1);
+        });
+    </script>
+
+</body>
+</html>

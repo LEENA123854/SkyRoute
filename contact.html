@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact SkyRoute for travel enquiries, trip planning and assistance.">
+
+    <title>Contact Us | SkyRoute</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo">
+            <i class="ri-flight-takeoff-fill"></i> SkyRoute
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <i class="ri-menu-line" id="menu-bar"></i>
+            <i class="ri-search-line" id="Search-btn"></i>
+            <i class="ri-user-line" id="login-btn"></i>
+        </div>
+
+        <form action="#" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="Search your destination...">
+            <label for="search-bar" class="ri-search-line"></label>
+        </form>
+    </header>
+
+    <!-- LOGIN FORM -->
+    <div class="login-form-container">
+
+        <i class="ri-close-line" id="form-close"></i>
+
+        <form action="#">
+            <h3>Login</h3>
+
+            <input type="email" class="box" placeholder="Enter your email">
+            <input type="password" class="box" placeholder="Enter your password">
+
+            <input type="submit" value="Login Now" class="btn">
+
+            <p>Don't have an account? <a href="#">Register now</a></p>
+        </form>
+
+    </div>
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+            <span>WE ARE HERE FOR YOU</span>
+
+            <h1>Let's Start a <em>Conversation</em></h1>
+
+            <p>
+                Have a question or planning your next adventure?
+                We'd love to hear from you. Let's make your travel dreams happen.
+            </p>
+
+            <a href="#contact-main" class="btn">Get In Touch</a>
+        </div>
+
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-main" id="contact-main">
+
+        <div class="contact-heading">
+            <span>CONTACT SKYROUTE</span>
+            <h2>We'd Love to <em>Hear From You</em></h2>
+            <p>Reach out to us for travel enquiries, assistance or simply to say hello.</p>
+        </div>
+
+        <div class="contact-info-grid">
+
+            <div class="contact-info-card">
+                <div class="contact-info-icon">
+                    <i class="ri-map-pin-line"></i>
+                </div>
+                <h3>Our Location</h3>
+                <p>Indore, Madhya Pradesh, India</p>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-info-icon">
+                    <i class="ri-mail-line"></i>
+                </div>
+                <h3>Email Us</h3>
+                <p>Send us your travel enquiries.</p>
+                <a href="mailto:hello@skyroute.com">hello@skyroute.com</a>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-info-icon">
+                    <i class="ri-customer-service-2-line"></i>
+                </div>
+                <h3>Let's Talk</h3>
+                <p>We're happy to help with your travel plans.</p>
+                <a href="contact.html#contact-form">Send an Enquiry</a>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM AND IMAGE -->
+        <div class="contact-layout">
+
+            <div class="contact-image">
+                <img src="airplane1.jpg" alt="Airplane flying above the clouds">
+
+                <div class="contact-image-overlay">
+                    <span>YOUR JOURNEY MATTERS</span>
+                    <h3>Every Great Journey Begins With a Conversation.</h3>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+
+                <div class="contact-form-heading">
+                    <span>GET IN TOUCH</span>
+                    <h2>Send Us a <em>Message</em></h2>
+                    <p>Fill in the details and tell us how we can help.</p>
+                </div>
+
+                <form id="contact-form">
+
+                    <div class="contact-input-group">
+                        <label for="contact-name">Your Name</label>
+                        <input type="text" id="contact-name"
+                            name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="contact-input-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email"
+                            name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="contact-input-group">
+                        <label for="contact-phone">Phone Number</label>
+                        <input type="tel" id="contact-phone"
+                            name="phone" placeholder="Enter 10-digit mobile number"
+                            pattern="[0-9]{10}" maxlength="10">
+                    </div>
+
+                    <div class="contact-input-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject"
+                            name="subject" placeholder="Enter message subject" required>
+                    </div>
+
+                    <div class="contact-input-group">
+                        <label for="contact-message">Your Message</label>
+                        <textarea id="contact-message" name="message"
+                            placeholder="Write your message here..." rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Send Message <i class="ri-send-plane-fill"></i>
+                    </button>
+
+                </form>
+
+                <div id="contact-response" class="contact-response" aria-live="polite"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="contact-cta">
+
+        <div>
+            <span>READY FOR YOUR NEXT ADVENTURE?</span>
+            <h2>Let's Plan Something <em>Wonderful.</em></h2>
+            <p>Your next unforgettable journey is waiting.</p>
+            <a href="booking.html" class="btn">Book Your Trip</a>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <section class="footer">
+
+        <div class="box-container">
+
+            <div class="box">
+                <h3>About Us</h3>
+                <p>
+                    SkyRoute helps you explore beautiful destinations
+                    and create unforgettable travel memories.
+                </p>
+            </div>
+
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About Us</a>
+                <a href="booking.html">Book Now</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="box">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+        </div>
+
+        <h1 class="credit">
+            Created for <span>SkyRoute</span> | All Rights Reserved
+        </h1>
+
+    </section>
+
+    <script src="Main.js"></script>
+
+    <!-- CONTACT FORM FRONTEND VALIDATION -->
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const contactResponse = document.getElementById("contact-response");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            contactResponse.textContent =
+                "Your message has been validated! Connect a backend or email service to actually send and store enquiries.";
+
+            contactResponse.className = "contact-response success";
+
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>
